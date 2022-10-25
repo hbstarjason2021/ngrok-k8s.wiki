@@ -1,1 +1,1 @@
-https://transfer.sh/kurator
+http://bashupload.com/KMFuS/kurator
